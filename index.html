@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Changes in food and drink purchases in the UK</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="js/dataChart.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <span class="tag">Food &amp; public health</span>
+        <h1>Changes in food and drink purchases in the UK</h1>
+        <p class="standfirst">A look at how purchases of some foods and drinks have changed at home and outside the home
+            between 2001 and 2025.</p>
+        <div class="byline">Based on the Department for Environment, Food &amp; Rural Affairs Family Food statistics
+        </div>
+    </header>
+    <main>
+        <div class="meta"><span><strong>Location:</strong> UK</span><span><strong>Period:</strong> 2001–2025, depending
+                on the dataset</span><span><strong>Type:</strong> Descriptive analysis</span></div>
+
+        <section class="abstract">
+            <h2>Summary</h2>
+            <p>This article looks at the changes in purchases of selected foods and drinks in the UK. The charts show
+                that people bought less of several drinks and takeaway foods outside the home than they did at the start
+                of the period. At home, purchases of low-calorie soft drinks went up, while purchases of some other soft
+                drinks went down. The changes were not the same for every food or drink.</p>
+        </section>
+
+        <h2>Introduction</h2>
+        <p>Food and drink habits can change over time. This article uses government statistics to look at a selection of
+            foods and drinks that are often seen as less healthy. It compares purchases made for use at home with
+            purchases made outside the home.</p>
+
+        <h2>Data and methods</h2>
+        <p>The data come from the UK Government's <em>Family Food</em> datasets, published by the Department for
+            Environment, Food &amp; Rural Affairs (Defra). The figures show average amounts purchased per person per
+            week. Drinks are measured in millilitres and food is measured in grams. The outside-home charts cover
+            2001–02 to 2024–25. The at-home charts cover 2001 to 2024.</p>
+        <p>The article describes the main changes that can be seen in the charts. It does not test why the changes
+            happened. Purchases are not exactly the same as what people eat or drink, because some food may be wasted or
+            shared.</p>
+
+        <h2>Results</h2>
+        <h3>Purchases outside the home</h3>
+        <p>The first chart shows that purchases of all three drink groups went down over the period. Sugary sodas fell
+            from 238 ml to 46 ml per person per week. Alcoholic drinks also fell, from 733 ml to 201 ml. Diet sodas went
+            down by a smaller amount, from 57 ml to 34 ml. There is a particularly large drop in all three groups in
+            2020–21.</p>
+        <figure>
+            <h3>Figure 1. Drink purchases outside the home</h3>
+            <div class="sub">Average millilitres purchased per person per week</div>
+            <div class="chart-wrap"><canvas id="lineBoissonOut"></canvas></div>
+            <div class="controls"><button id="toggleTypeBoissonOut">Switch to a bar chart</button><label
+                    for="sliderBoissonOut">Year: <strong id="labelAnneeBoissonOut">2001-02</strong></label><input
+                    type="range" id="sliderBoissonOut" min="0" max="24" value="0">
+                <div id="resumeBoissonOut"></div>
+            </div>
+            <p>The chart can be changed from a line chart to a bar chart. Use the slider to see the values for
+                each year.</p>
+        </figure>
+        <p>The second chart shows that purchases of the selected foods outside the home also mostly went down. Fries
+            fell from 50 g to 21 g per person per week. Meat pies and puff pastries fell from 14 g to 5 g. Hamburger
+            purchases went from 25 g to 14 g, and pizzas went from 13 g to 8 g. The amount of Indian, Chinese and Thai
+            dishes changed less, going from 22 g to 18 g.</p>
+        <figure>
+            <h3>Figure 2. Food purchases outside the home</h3>
+            <div class="sub">Average grams purchased per person per week</div>
+            <div class="chart-wrap"><canvas id="lineNourritureOut"></canvas></div>
+            <div class="controls"><button id="toggleTypeNourritureOut">Switch to a bar chart</button><label
+                    for="sliderNourritureOut">Year: <strong id="labelAnneeNourritureOut">2001-02</strong></label><input
+                    type="range" id="sliderNourritureOut" min="0" max="24" value="0">
+                <div id="resumeNourritureOut"></div>
+            </div>
+            <p>The chart can be changed from a line chart to a bar chart. Use the slider to see the values for
+                each year.</p>
+        </figure>
+
+        <h3>Purchases at home</h3>
+        <p>The third chart shows a difference between low-calorie and non-low-calorie soft drinks. Purchases of
+            concentrated soft drinks that were not low calorie fell from 608 ml in 2001 to 172 ml in 2024. The
+            non-concentrated version fell from 658 ml to 301 ml. On the other hand, low-calorie concentrated soft drinks
+            rose from 144 ml to 406 ml. Low-calorie non-concentrated drinks also increased, from 335 ml to 569 ml.</p>
+        <figure>
+            <h3>Figure 3. Drink purchases at home</h3>
+            <div class="sub">Average millilitres purchased per person per week</div>
+            <div class="chart-wrap"><canvas id="lineBoissonHome"></canvas></div>
+            <div class="controls"><button id="toggleTypeBoissonHome">Switch to a bar chart</button><label
+                    for="sliderBoissonHome">Year: <strong id="labelAnneeBoissonHome">2001</strong></label><input
+                    type="range" id="sliderBoissonHome" min="0" max="23" value="0">
+                <div id="resumeBoissonHome"></div>
+            </div>
+            <p>The chart can be changed from a line chart to a bar chart. Use the slider to see the values for
+                each year.</p>
+        </figure>
+        <p>The last chart shows that food purchases at home changed in different ways. Cooked meals and prepared meats
+            increased from 145 g to 184 g per person per week. Table sugar went down from 112 g to 57 g. Purchases of
+            potato chips and snacks stayed quite similar, starting at 59 g and ending at 61 g. Cakes, brioches and
+            pastries also changed only slightly, from 163 g to 159 g. Pizza purchases increased from 70 g to 84 g.</p>
+        <figure>
+            <h3>Figure 4. Food purchases at home</h3>
+            <div class="sub">Average grams purchased per person per week</div>
+            <div class="chart-wrap"><canvas id="lineNourritureHome"></canvas></div>
+            <div class="controls"><button id="toggleTypeNourritureHome">Switch to a bar chart</button><label
+                    for="sliderNourritureHome">Year: <strong id="labelAnneeNourritureHome">2001</strong></label><input
+                    type="range" id="sliderNourritureHome" min="0" max="23" value="0">
+                <div id="resumeNourritureHome"></div>
+            </div>
+            <p>The chart can be changed from a line chart to a bar chart. Use the slider to see the values for
+                each year.</p>
+        </figure>
+
+        <h2>Discussion</h2>
+        <p>Overall, the charts show that purchases of several selected drinks and foods outside the home decreased. At
+            home, low-calorie soft drink purchases increased, while other soft drink purchases decreased. Food purchases
+            at home were more mixed: some went up, some went down and some stayed at a similar level.</p>
+        <p>The large fall in purchases outside the home in 2020–21 happened during the COVID-19 pandemic, when
+            restaurants and other places selling food were affected by restrictions. The chart shows that purchases fell
+            at this time, but it cannot prove that the pandemic was the only reason.</p>
+        <p>There are some limits to this analysis. It only looks at the categories included in the charts, not people's
+            whole diets. It also shows purchases rather than the exact amount people ate or drank. Because of this, the
+            charts cannot tell us whether people's health improved or got worse.</p>
+
+        <h2>Conclusion</h2>
+        <p>The data show that purchases of some foods and drinks in the UK have changed since 2001. Purchases outside
+            the home generally fell in the categories shown. At home, purchases of low-calorie soft drinks increased,
+            but food trends were mixed. The charts give an overview of these changes, but more information would be
+            needed to understand what they mean for people's health.</p>
+
+        <h2>Data source</h2>
+        <p class="source">Department for Environment, Food &amp; Rural Affairs. <em>Family Food datasets</em>. Available
+            at: <a href="https://www.gov.uk/government/statistical-data-sets/family-food-datasets" target="_blank"
+                rel="noopener">https://www.gov.uk/government/statistical-data-sets/family-food-datasets</a>.</p>
+    </main>
+</body>
+
+</html>
