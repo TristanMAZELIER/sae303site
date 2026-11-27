@@ -499,33 +499,19 @@ function setupEventListener() {
     ];
 
     // Création des évenements affiché sur les graphiques
-    const evenementBoisson = [
-        { label: '2011', text: 'evenement', color: 'rgba(108, 117, 125, 0.9)', align: 'center' },
-        { label: '2015', text: 'evenement', color: 'rgba(255, 159, 64, 1)', align: 'right', offsetY: 28 },
+    const evenementOut = [
         { label: '2020-21', text: 'COVID-19', color: 'rgba(220, 53, 69, 1)', bandWidth: 34, bandColor: 'rgba(220, 53, 69, 0.08)', align: 'center' }
     ];
 
-    const evenementNourriture = [
-        { label: '2015', text: 'evenement', color: 'rgba(108, 117, 125, 0.9)', align: 'center' },
-        { label: '2020-21', text: 'COVID-19', color: 'rgba(220, 53, 69, 1)', bandWidth: 34, bandColor: 'rgba(220, 53, 69, 0.08)', align: 'right' }
-    ];
-
-    const evenementNourritureHome = [
-        { label: '2015', text: 'evenement', color: 'rgba(108, 117, 125, 0.9)', align: 'center' },
+    const evenementHome = [
         { label: '2020', text: 'COVID-19', color: 'rgba(220, 53, 69, 1)', bandWidth: 34, bandColor: 'rgba(220, 53, 69, 0.08)', align: 'right' }
     ];
 
-    const evenementBoissonHome = [
-        { label: '2011', text: 'evenement', color: 'rgba(108, 117, 125, 0.9)', align: 'center' },
-        { label: '2015', text: 'evenement', color: 'rgba(255, 159, 64, 1)', align: 'right', offsetY: 28 },
-        { label: '2020', text: 'COVID-19', color: 'rgba(220, 53, 69, 1)', bandWidth: 34, bandColor: 'rgba(220, 53, 69, 0.08)', align: 'center' }
-    ];
-
     // Création des graphiques.
-    const ctrlBoissonOut = creationGraphiqueAnime("lineBoissonOut", periodes, donneesBoissonOut, 800, evenementBoisson);
-    const ctrlNourritureOut = creationGraphiqueAnime("lineNourritureOut", periodes, donneesNourritureOut, 60, evenementNourriture);
-    const ctrlBoissonHome = creationGraphiqueAnime("lineBoissonHome", periodesHome, donneesBoissonHome, 800, evenementBoissonHome);
-    const ctrlNourritureHome = creationGraphiqueAnime("lineNourritureHome", periodesHome, donneesNourritureHome, 200, evenementNourritureHome);
+    const ctrlBoissonOut = creationGraphiqueAnime("lineBoissonOut", periodes, donneesBoissonOut, 800, evenementOut);
+    const ctrlNourritureOut = creationGraphiqueAnime("lineNourritureOut", periodes, donneesNourritureOut, 60, evenementOut);
+    const ctrlBoissonHome = creationGraphiqueAnime("lineBoissonHome", periodesHome, donneesBoissonHome, 800, evenementHome);
+    const ctrlNourritureHome = creationGraphiqueAnime("lineNourritureHome", periodesHome, donneesNourritureHome, 200, evenementHome);
 
     // Liaison des éléments de controle des graphiques avec les canvas des graphiques.
     lierControlesExternes("BoissonOut", ctrlBoissonOut, periodes, donneesBoissonOut);
